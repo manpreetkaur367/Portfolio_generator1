@@ -1,0 +1,10 @@
+{
+  "name": "Alex Student",
+  "role": "Software Engineer",
+  "email": "alex@example.com",
+  "about": "I'm a software engineer who builds web applications, experiments with AI, and writes about engineering.",
+  "projects": [
+    { "title": "Portfolio Generator", "description": "An AI-powered portfolio generator that creates static sites and React templates.", "url": "https://example.com" },
+    { "title": "Chatbot", "description": "A research chatbot with retrieval-augmented generation.", "url": "https://example.com" }
+  ]
+}

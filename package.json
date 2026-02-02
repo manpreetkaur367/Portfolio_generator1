@@ -1,0 +1,42 @@
+{
+  "name": "ai-portfolio-generator",
+  "version": "1.0.0",
+  "description": "Full-stack AI-powered portfolio generator with React frontend and Node.js backend",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "generate": "node src/cli.js",
+    "dev": "live-server dist --port=3001 --open=./index.html",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build:client": "cd client && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "portfolio",
+    "generator",
+    "ai",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "full-stack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^10.0.0",
+    "ejs": "^3.1.9",
+    "fs-extra": "^11.1.1",
+    "inquirer": "^9.2.7",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
